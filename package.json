@@ -1,0 +1,32 @@
+{
+  "name": "@disqada/fullbot",
+  "version": "3.1.3",
+  "description": "A ready-to-use Discord bot template built with @DisQada/HalfBot",
+  "main": "bot/launch.js",
+  "type": "module",
+  "scripts": {
+    "start": "node .",
+    "format": "prettier . --write --ignore-path .gitignore",
+    "test": "mocha ./test/index.js"
+  },
+  "keywords": [
+    "halfbot",
+    "fullbot",
+    "bot",
+    "discord",
+    "discord bot",
+    "template",
+    "example"
+  ],
+  "author": "DisQada <hi@disqada.org> (https://links.disqada.org)",
+  "contributors": [],
+  "license": "MIT",
+  "dependencies": {
+    "@disqada/halfbot": "^4.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "mocha": "^10.7.3",
+    "prettier": "^3.3.3"
+  }
+}

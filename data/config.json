@@ -1,0 +1,12 @@
+{
+  "presence": {
+    "status": "online",
+    "activities": [
+      {
+        "name": "discord app development",
+        "type": 5,
+        "url": "https://github.com/DisQada/FullBot"
+      }
+    ]
+  }
+}

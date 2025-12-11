@@ -1,0 +1,23 @@
+[
+  {
+    "category": "Main",
+    "urls": [
+      ["Website", "https://disqada.org"],
+      ["GitHub", "https://github.com/DisQada"]
+    ]
+  },
+  {
+    "category": "Community",
+    "urls": [
+      ["Discord", "https://discord.gg/2ncvy3spHY"],
+      ["Reddit", "https://reddit.com/r/DisQada"]
+    ]
+  },
+  {
+    "category": "Social Media",
+    "urls": [
+      ["LinkedIn", "https://linkedin.com/company/DisQada"],
+      ["𝕏", "https://x.com/DisQada"]
+    ]
+  }
+]
